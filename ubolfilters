@@ -33,7 +33,7 @@ mail.ru,app.mail.ru##a.[data-test-id="sidebar"]
 mail.ru,app.mail.ru##a.[data-test-id="sidebar-nav-ul"]
 mail.ru,app.mail.ru##div[class^="sidebar-container"]
 mail.ru##div.layer-window__container
-#mail.ru##div.sidebar-navigation-mailspace-tooltip
+mail.ru##div.sidebar-navigation-mailspace-tooltip
 mail.ru##div.themes-widget-cloudy__button
 #Pikabu
 pikabu.ru##div.thematic-campaign
