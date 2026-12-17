@@ -36,7 +36,7 @@ mail.ru##div.sidebar-navigation-mailspace-tooltip
 mail.ru,app.mail.ru##nav[aria-label="Проекты"]
 mail.ru,app.mail.ru##.ph-projects
 mail.ru##a[href*="space.mail.ru"]
-mail.ru,app.mail.ru##[title="Последние скидки года в подписке Mail Space"]
+mail.ru,app.mail.ru##img.ph-logo__img
 mail.ru##div.themes-widget-cloudy__button
 #Pikabu
 pikabu.ru##div.thematic-campaign
