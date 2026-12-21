@@ -2,6 +2,10 @@
 investing.com##[style="background: rgb(255, 107, 0);"]
 investing.com##section > div > a[href][title][style][data-google-interstitial]
 #Yandex
+yandex.ru,ya.ru##.theader__doodle
+yandex.ru,ya.ru##.search-modes__list
+yandex.ru,ya.ru##.home-link2_color_inherit.Elka2027HeaderEntry.home-link2
+yandex.ru,ya.ru##.plus-link
 ya.ru,yandex.ru##.AdvRsyaOrganic
 ya.ru,yandex.ru##div[class^="Root"]:has-text(Может заинтересовать):has-text(Реклама)
 yandex.ru,ya.ru##[data-chunk][data-ssr-uid] > [aria-hidden][tabindex] div
